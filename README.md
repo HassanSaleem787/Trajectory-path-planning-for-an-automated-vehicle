@@ -2,6 +2,8 @@
 
 Python planner that finds a smooth, collision-free overtaking path around an obstacle in the ego lane. It checks every candidate path against vehicle limits and safety distances, then picks the best one with a cost function.
 
+The planned trajectories were then tested in the **CARLA simulator** (videos below).
+
 The project covers 3 scenarios:
 
 | Script | Scenario | What the planner does |
@@ -42,3 +44,12 @@ Each script prints the selected trajectory and safety results in the terminal, t
 1. Trajectory plot (all feasible paths in blue, selected path in red; Scenarios 2 and 3 are animated)
 2. Lateral acceleration over time
 3. Steering angle over time
+
+## CARLA simulation videos
+
+The selected trajectories were driven in CARLA and recorded with 4 camera views (top view, ego front bumper, obstacle front bumper, chase camera).
+
+- [Scenario 1: Static vehicle ahead](videos/scenario_1.mp4)
+- [Scenario 2: Slow-moving vehicle ahead](videos/scenario_2.mp4)
+
+> The scripts in this repo are the trajectory planners. The CARLA script that runs the vehicles in the simulator is not included yet.
