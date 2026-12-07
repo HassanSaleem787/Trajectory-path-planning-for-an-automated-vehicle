@@ -51,5 +51,6 @@ The selected trajectories were driven in CARLA and recorded with 4 camera views 
 
 - [Scenario 1: Static vehicle ahead](videos/scenario_1.mp4)
 - [Scenario 2: Slow-moving vehicle ahead](videos/scenario_2.mp4)
+- [Scenario 3: Pedestrian crossing during overtake](videos/scenario_3.mp4)
 
 > The scripts in this repo are the trajectory planners. The CARLA script that runs the vehicles in the simulator is not included yet.
