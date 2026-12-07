@@ -1222,7 +1222,7 @@ def print_terminal_summary(total, feasible_results, result, rejection_summary):
     print("\n========== DECISION ==========")
     print(f"Decision mode: {result['mode']}")
 
-    if result["mode"] == "WAIT_FOR_PEDESTRIAN_THEN_CONTINUE":
+    if result["mode"] == "BRAKE_WAIT_UNTIL_SAFE_THEN_OVERTAKE":
         print(f"Decision time: {result['decision_time']:.3f} s")
         print(f"Decision x: {result['decision_x']:.3f} m")
         print(f"Decision y: {result['decision_y']:.3f} m")
